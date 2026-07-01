@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0154/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 七處三觀經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0150A.xml
+    old_id: T02n0150A
+hash: sha256:061b201191d31682abe9c60272ce1c7d6d196fa7626e3175a7f0ecbdae689bba
